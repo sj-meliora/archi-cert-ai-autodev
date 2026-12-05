@@ -4,17 +4,22 @@
 
 ## 프로젝트 목적
 
-사내 **아키텍트 인증 개인 과제 재도전**을 준비하는 repo. 새 주제를 정해 구조설계를 수행하고 산출물을 관리한다.
+사내 **아키텍트 인증 개인 과제 재도전**(`sj-meliora/archi-cert`, 주제: SMP 아키텍처 설계)을 달성하는 데 필요한 **제반 기술**을 만드는 repo. 이 repo 자체는 인증 과제의 주제가 아니다.
 
-과제 범위 (요구사항 분석 → 설계):
-1. 유저 시나리오
-2. System Context Diagram
-3. 기능 요구사항
-4. 비기능 요구사항
-5. 품질 속성 + 품질 속성 시나리오
-6. Design Point 설계 (최대 4개)
+만드는 것:
+1. 설계 단계의 정형 검증: 초기 설계의 잠재 리스크(데드락, hazard 누락 등)를 구현 전에 찾는다.
+2. 구현·평가 단계의 모사 시뮬레이터: 실제 FW의 동작을 모사해 설계안별 성능을 수치로 비교한다.
+3. 위 둘을 사람의 개입을 줄여 개발하는 방법(AI 기반 개발 자동화).
 
-이전 시도의 산출물은 `sj-meliora/archi-personal-project`에 있다. 참고만 하고 그대로 가져오지 않는다.
+인증 과제의 산출물, 도메인 지식(`kb/`), 설계 결정(`decisions/`)은 `sj-meliora/archi-cert`에서 관리한다. 이 repo의 결과물은 과제에서 검증의 수단으로만 쓰이며, Design Point로 올리지 않는다(`LESSON-LEARNED.md` 다짐 1, 다짐 4).
+
+## 기준 문서
+
+작업 전에 다음 문서를 확인한다.
+
+- [`PROJECT-REQUIREMENTS.md`](PROJECT-REQUIREMENTS.md): 이 repo가 제공해야 하는 것
+- [`LESSON-LEARNED.md`](LESSON-LEARNED.md): 2026년 심사평과 다짐
+- `sj-meliora/archi-cert`의 `kb/`와 `decisions/`: 도메인 사실과 과제 차원의 결정. 이 repo에서 도메인 사실을 지어내지 않는다.
 
 ## 환경
 
